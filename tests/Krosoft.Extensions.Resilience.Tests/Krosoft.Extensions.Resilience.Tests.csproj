@@ -3,7 +3,7 @@
 		<FrameworkReference Include="Microsoft.AspNetCore.App" />
 	</ItemGroup>
 	<ItemGroup>
-		<PackageReference Include="Krosoft.Extensions.Testing" Version="2026.11.29.14445" />
+		<PackageReference Include="Krosoft.Extensions.Testing" Version="2026.11.30.14505" />
 	</ItemGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\..\src\Krosoft.Extensions.Resilience\Krosoft.Extensions.Resilience.csproj" />
